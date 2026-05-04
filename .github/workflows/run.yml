@@ -1,0 +1,24 @@
+name: Telegram Auto Forward
+
+on:
+  workflow_dispatch: # इससे आप खुद मैनुअली बॉट को चालू कर सकते हैं
+
+jobs:
+  run-bot:
+    runs-on: ubuntu-latest
+    steps:
+    - name: Checkout Code
+      uses: actions/checkout@v4
+
+    - name: Set up Python
+      uses: actions/setup-python@v5
+      with:
+        python-version: '3.12'
+
+    - name: Install Speed Boosters
+      run: |
+        pip install telethon cryptg tgcrypto
+
+    - name: Run Script
+      run: |
+        python bot.py

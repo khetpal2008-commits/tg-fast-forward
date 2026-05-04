@@ -12,7 +12,7 @@ target_chat = 'me'  # आपके Saved Messages में जाएगा
 source_channel = -1002107725616  
 
 # ⚠️ यहाँ अपना String Session डालें जो आपने पहले निकाला था
-session_string = "यहाँ अपना स्ट्रिंग सेशन डालें"  
+session_string = "BVtsOMcBuzfjn6J5UVB0b2BdLGN1133XTqHMCDz0XErnDctBOhOQQHTqGJ_CfUnaWCmdK8S6e7eT5IztspdxqKD-UFp2lu8FIQmHXg-QcHYnMBoDXpuXZr3UpdgXZ4zBX3813r5KFDR_V4hn40xN9EV-yq8Bxzy-HvfC3zfFt6UQXWewB1eA1ta-t7qnC_bQzFyNQhL_pbXJZzFAfIxAaPG3qLhWBNr2W8T9Fs6hwYNb4SzfRrDMZ8iT7mMQr13jhXNhMrorQgBkVzze22brTww2rjffgsv4Y2fuwhuuE3hQl3_bf1GOzOz3aYG95xDvGjvZ9NyhuNbTdi2fndqZiGJsKJ3_vqI="  
 # ---------------------
 
 client = TelegramClient(StringSession(session_string), api_id, api_hash, connection_retries=100)
